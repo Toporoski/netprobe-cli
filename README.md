@@ -90,4 +90,5 @@ netprobe --verbose run google.com --http https://example.com
 ---
 
 ## 📜 Licença
-MIT
+
+Licença MIT – veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
