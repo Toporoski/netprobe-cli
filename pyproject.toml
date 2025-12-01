@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netprobe-cli"
+version = "0.1.0"
+description = "NetProbe CLI: ferramenta de diagnóstico de rede (ping, traceroute, DNS, HTTP) com relatórios"
+authors = [{ name = "Seu Nome" }]
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["network", "cli", "ping", "traceroute", "dns", "http", "diagnostics"]
+dependencies = [
+  "click>=8.1",
+  "requests>=2.32",
+]
+
+[project.scripts]
+netprobe = "core.cli:main"
